@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #222;
+}
+
+header {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 1.6rem;
+    text-align: center;
+    color: #382536;
+    padding: 20px 0;
+    margin: 0;
+    border-bottom: 1px solid #e6a16b;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 35px;
+    padding: 15px 25px;
+    border-bottom: 1px solid #e6a16b;
+}
+
+nav a {
+    color: #b00020;
+    text-decoration: none;
+    font-size: 0.8rem;
+}
+
+main {
+    max-width: 850px;
+    margin: 35px auto 25px;
+}
+
+article {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.article-details {
+    text-align: right;
+    font-size: 0.8rem;
+    line-height: 1.8;
+    padding-right: 25px;
+    border-right: 1px solid #e6a16b;
+}
+
+.article-details p {
+    margin: 0 0 5px;
+}
+
+.article-content {
+    padding: 10px 0;
+}
+
+.article-content h2 {
+    font-family: Georgia, serif;
+    font-size: 1.2rem;
+    color: #b00020;
+    margin: 0 0 15px;
+}
+
+.article-content img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 250px;
+    margin: 0 auto 12px;
+}
+
+.article-content p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.stars {
+    color: #e5a000;
+    letter-spacing: 1px;
+}
+
+footer {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    border-top: 1px solid #e6a16b;
+    border-bottom: 1px solid #e6a16b;
+    padding: 10px;
+    font-size: 0.85rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    article {
+        grid-template-columns: 100px 1fr;
+        gap: 15px;
+    }
+
+    .article-details {
+        padding-right: 12px;
+        font-size: 0.7rem;
+    }
+
+    .article-content h2 {
+        font-size: 1rem;
+    }
+
+    .article-content img {
+        max-height: 200px;
+    }
+}
