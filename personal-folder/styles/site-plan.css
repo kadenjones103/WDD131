@@ -1,14 +1,4 @@
-/* if you are using any Google fonts change the font names below to your fonts. 
-Any spaces in your font name should be replaced with a +. 
-Fonts are separated by a | */
-@import url("https://fonts.googleapis.com/css?family=IM+Fell+French+Canon+SC|Lato");
-
-
-/* Google Fonts */
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap");
-
-
-/* Google Fonts */
+/* Google Fonts: Montserrat for headings and Inter for paragraphs */
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap");
 
 :root {
@@ -17,6 +7,7 @@ Fonts are separated by a | */
   --secondary-color: #292929;
   --accent1-color: #D62828;
   --accent2-color: #BDBDBD;
+  --background-color: #F5F5F5;
 
   /* Fonts */
   --heading-font: "Montserrat", sans-serif;
