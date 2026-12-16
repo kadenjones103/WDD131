@@ -1,0 +1,1109 @@
+:root {
+    --primary: #0B0D0F;
+    --secondary: #171A1D;
+    --card-dark: #202428;
+
+    --accent: #D62828;
+    --accent-hover: #A91F1F;
+
+    --background: #F2F3F1;
+    --white: #FFFFFF;
+
+    --light-text: #BDBDBD;
+    --dark-text: #202326;
+    --muted-text: #5F676D;
+
+    --border-light: #DFE1E0;
+    --border-dark: #34393D;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    overflow-x: hidden;
+
+    font-family: "Inter", sans-serif;
+    background: var(--background);
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.2;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img,
+model-viewer {
+    max-width: 100%;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    min-height: 85px;
+
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 0.8rem 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+
+    border-bottom: 1px solid #292D30;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.logo small {
+    color: #BDBDBD;
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.55rem;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+    margin-top: 4px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #BDBDBD;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+
+    padding: 0.85rem 1rem;
+    border-radius: 4px;
+    border-bottom: 2px solid transparent;
+
+    transition: color 0.2s, background 0.2s;
+}
+
+nav a:hover {
+    color: var(--white);
+    background: #1C2024;
+    border-bottom-color: var(--accent);
+}
+
+.hero {
+    background: var(--secondary);
+    color: var(--white);
+
+    min-height: 620px;
+
+    padding: 5rem 6%;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 2rem;
+}
+
+.hero-content {
+    width: 100%;
+    min-width: 0;
+    max-width: 620px;
+}
+
+.eyebrow {
+    color: #FF7777;
+
+    font-weight: 800;
+    font-size: 0.75rem;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 7vw, 5.5rem);
+    font-weight: 800;
+
+    letter-spacing: -3px;
+    line-height: 1.02;
+
+    margin: 0 0 1.5rem;
+}
+
+.hero-content > p:not(.eyebrow) {
+    color: #C0C3C5;
+    font-size: 1rem;
+    max-width: 520px;
+    line-height: 1.9;
+}
+
+.button {
+    display: inline-block;
+
+    background: var(--accent);
+    color: var(--white);
+
+    padding: 0.95rem 1.6rem;
+    margin-top: 1.3rem;
+
+    border-radius: 4px;
+
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    transition: background 0.2s, transform 0.2s;
+}
+
+.button:hover {
+    background: var(--accent-hover);
+    transform: translateY(-3px);
+}
+
+.truck-viewer {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.hero-model {
+    display: block;
+
+    width: 100%;
+    height: 350px;
+    min-height: 280px;
+
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+
+    --poster-color: transparent;
+}
+
+.viewer-instructions {
+    color: #BDBDBD;
+
+    text-align: center;
+    font-size: 0.8rem;
+
+    margin: 0;
+}
+
+.viewer-instructions span {
+    color: #FF7777;
+    font-size: 1.2rem;
+    margin-right: 5px;
+}
+
+.truck-overview {
+    background: #E9EBE9;
+    padding: 4rem 6%;
+}
+
+.section-heading {
+    margin-bottom: 2rem;
+}
+
+.section-heading h2 {
+    font-size: clamp(1.7rem, 4vw, 2.5rem);
+    letter-spacing: -1px;
+    margin: 0.5rem 0 0.8rem;
+}
+
+.section-heading > p:not(.eyebrow) {
+    color: var(--muted-text);
+    max-width: 650px;
+}
+
+.truck-photo {
+    display: block;
+
+    width: 100%;
+    max-height: 380px;
+
+    object-fit: cover;
+
+    border-radius: 6px;
+    margin: 2rem 0;
+}
+
+.truck-photo-placeholder {
+    min-height: 220px;
+
+    background: var(--secondary);
+    color: #FFFFFF;
+
+    border: 1px solid var(--border-dark);
+    border-radius: 6px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    margin: 2rem 0;
+    padding: 2rem;
+
+    text-align: center;
+}
+
+.truck-photo-placeholder strong {
+    color: #FF7777;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.2rem;
+}
+
+.truck-photo-placeholder span {
+    color: #E0E0E0;
+    font-size: 0.85rem;
+}
+
+.spec-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.spec-card {
+    background: var(--white);
+
+    padding: 1.3rem;
+
+    border-radius: 5px;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid var(--accent);
+
+    transition: transform 0.2s;
+}
+
+.spec-card:hover {
+    transform: translateY(-4px);
+}
+
+.spec-card h3 {
+    color: var(--muted-text);
+
+    font-family: "Inter", sans-serif;
+    font-size: 0.72rem;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    margin: 0 0 0.7rem;
+}
+
+.spec-card p {
+    color: var(--dark-text);
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.15rem;
+    font-weight: 800;
+
+    margin: 0;
+}
+
+.recent-projects {
+    background: #F8F8F6;
+    padding: 4rem 6%;
+}
+
+.center-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.content-section {
+    padding: 4rem 6%;
+}
+
+#projects .eyebrow,
+#maintenance .eyebrow,
+#parts .eyebrow {
+    color: #A91F1F;
+}
+
+.add-form {
+    background: var(--secondary);
+    color: var(--white);
+
+    padding: 1.5rem;
+
+    border: 1px solid var(--border-dark);
+    border-radius: 6px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.2rem;
+
+    margin: 1rem 0;
+}
+
+.add-form label {
+    display: grid;
+    gap: 0.5rem;
+
+    color: #D5D8D9;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.add-form input,
+.add-form select {
+    width: 100%;
+    min-width: 0;
+
+    padding: 0.9rem;
+
+    background: #292E32;
+    color: var(--white);
+
+    border: 1px solid #444B50;
+    border-radius: 4px;
+
+    font: inherit;
+    font-size: 0.9rem;
+}
+
+.add-form input::placeholder {
+    color: #BDBDBD;
+}
+
+.add-form input:focus,
+.add-form select:focus {
+    outline: 2px solid #FF7777;
+    outline-offset: 2px;
+}
+
+.add-form button {
+    background: var(--accent);
+    color: var(--white);
+
+    border: none;
+    border-radius: 4px;
+
+    padding: 0.95rem 1.3rem;
+
+    font-size: 0.85rem;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+.add-form button:hover {
+    background: var(--accent-hover);
+}
+
+.form-message {
+    min-height: 1.5rem;
+
+    color: #176B34;
+
+    font-weight: 700;
+    font-size: 0.85rem;
+
+    margin: 0.5rem 0 1.5rem;
+}
+
+.filter-panel {
+    background: #E9EBE9;
+
+    border: 1px solid #D5D9D6;
+    border-radius: 6px;
+
+    padding: 1.5rem;
+    margin: 2.5rem 0;
+}
+
+.filter-panel h3 {
+    margin-top: 0;
+}
+
+
+.filter-controls {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.filter-controls label {
+    display: grid;
+    gap: 0.5rem;
+
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+.filter-controls input,
+.filter-controls select {
+    width: 100%;
+    padding: 0.9rem;
+
+    background: var(--white);
+    color: var(--dark-text);
+
+    border: 1px solid #AEB4B0;
+    border-radius: 4px;
+}
+
+.filter-row {
+    margin-top: 1.5rem;
+}
+
+.filter-row > span {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.filter-button {
+    background: var(--white);
+    color: #34393D;
+
+    border: 1px solid #AEB4B0;
+    border-radius: 4px;
+
+    padding: 0.6rem 0.9rem;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.project-list-heading {
+    margin-top: 2rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.3rem;
+}
+
+.project-card {
+    background: var(--white);
+
+    padding: 1rem;
+
+    border: 1px solid var(--border-light);
+    border-top: 3px solid var(--accent);
+    border-radius: 5px;
+
+    transition: transform 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+}
+
+.project-image {
+    display: block;
+
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.project-image-placeholder {
+    width: 100%;
+    height: 180px;
+
+    background: var(--secondary);
+    color: #FFFFFF;
+
+    border-radius: 4px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 0.5rem;
+}
+
+.project-image-placeholder strong {
+    color: #FF7777;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.1rem;
+}
+
+.project-image-placeholder span {
+    color: #D5D8D9;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+}
+
+.project-card h3 {
+    color: var(--dark-text);
+    font-size: 1.15rem;
+    margin: 1rem 0 0.7rem;
+}
+
+.project-card p {
+    color: var(--muted-text);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.project-meta {
+    font-size: 0.8rem !important;
+    font-weight: 700;
+}
+
+.project-category {
+    color: #A91F1F !important;
+}
+
+.status {
+    display: inline-block;
+
+    padding: 0.35rem 0.7rem;
+
+    border-radius: 3px;
+
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    text-transform: uppercase;
+}
+
+.complete {
+    background: #DFF3E4;
+    color: #176B34;
+}
+
+.in-progress {
+    background: #FFF0D2;
+    color: #805000;
+}
+
+.planned {
+    background: #E8EBEF;
+    color: #43505B;
+}
+
+.details-button {
+    display: block;
+
+    width: 100%;
+    margin-top: 1rem;
+
+    padding: 0.75rem;
+
+    background: #E9EBE9;
+    color: var(--dark-text);
+
+    border: 1px solid #C6CBC7;
+    border-radius: 4px;
+
+    font-size: 0.8rem;
+    font-weight: 800;
+
+    cursor: pointer;
+}
+
+.details-button:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.project-details {
+    margin-top: 1rem;
+    padding: 0.8rem;
+
+    background: #F2F3F1;
+    border-left: 3px solid var(--accent);
+    border-radius: 3px;
+}
+
+.project-details p {
+    margin: 0;
+}
+
+#no-results {
+    color: var(--muted-text);
+    font-weight: 600;
+}
+
+#maintenance {
+    background: #E9EBE9;
+}
+
+.maintenance-dashboard {
+    background: var(--white);
+
+    padding: 1.5rem;
+
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+
+    margin-bottom: 2rem;
+}
+
+.maintenance-dashboard h3 {
+    margin-top: 0;
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    margin-bottom: 1rem;
+}
+
+#progress-text {
+    color: #A91F1F;
+}
+
+progress {
+    width: 100%;
+    height: 12px;
+
+    border: none;
+    border-radius: 20px;
+
+    overflow: hidden;
+    accent-color: var(--accent);
+}
+
+.maintenance-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+
+    margin-top: 1.5rem;
+}
+
+.maintenance-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    background: #F8F8F6;
+
+    padding: 1rem;
+
+    border: 1px solid var(--border-light);
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+.maintenance-item input {
+    width: 19px;
+    height: 19px;
+
+    accent-color: var(--accent);
+    flex-shrink: 0;
+}
+
+.task-name {
+    flex: 1;
+    color: var(--dark-text);
+    font-size: 0.9rem;
+}
+
+.task-status {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #805000;
+}
+
+.task-status.completed {
+    color: #176B34;
+}
+
+.maintenance-item input:checked ~ .task-name {
+    text-decoration: line-through;
+    color: var(--muted-text);
+}
+
+#maintenance-message {
+    margin-top: 1rem;
+    color: #176B34;
+    font-weight: 700;
+}
+
+.service-history {
+    margin-top: 4rem;
+}
+
+.service-history .section-heading {
+    margin-bottom: 1.5rem;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 5px;
+}
+
+.service-table {
+    width: 100%;
+    min-width: 550px;
+
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.service-table th {
+    background: var(--secondary);
+    color: var(--white);
+
+    padding: 1rem;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.service-table td {
+    padding: 1rem;
+
+    border-bottom: 1px solid var(--border-light);
+
+    color: var(--dark-text);
+    font-size: 0.85rem;
+}
+
+.service-table tbody tr:nth-child(even) {
+    background: #F2F3F1;
+}
+
+.service-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+#parts {
+    background: #F8F8F6;
+}
+
+.parts-container {
+    margin-top: 2rem;
+}
+
+.parts-container h3 {
+    margin-bottom: 1rem;
+}
+
+.parts-list {
+    background: var(--white);
+
+    padding: 1.3rem;
+
+    border: 1px solid var(--border-light);
+    border-radius: 5px;
+
+    margin-bottom: 1rem;
+}
+
+.part-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+
+    padding: 1rem 0;
+
+    border-bottom: 1px solid var(--border-light);
+
+    font-size: 0.95rem;
+}
+
+.part-item:last-child {
+    border-bottom: none;
+}
+
+.part-item span:last-child {
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.total-cost {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+
+    padding: 1.5rem;
+
+    background: var(--primary);
+    color: var(--white);
+
+    margin-top: 1rem;
+
+    border-radius: 5px;
+    border-left: 4px solid var(--accent);
+}
+
+.total-cost span {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.total-cost strong {
+    color: #FF7777;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+}
+
+.site-footer {
+    background: var(--primary);
+    color: var(--light-text);
+
+    text-align: center;
+
+    padding: 2.5rem 1.5rem;
+
+    border-top: 3px solid var(--accent);
+
+    font-size: 0.85rem;
+}
+
+.site-footer .logo {
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.site-footer nav {
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.site-footer p {
+    margin: 0.5rem 0;
+}
+
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+    outline: 3px solid #FF7777;
+    outline-offset: 3px;
+}
+
+@media screen and (min-width: 700px) {
+
+    .hero {
+        grid-template-columns:
+            minmax(0, 0.85fr)
+            minmax(0, 1.15fr);
+
+        gap: 2rem;
+    }
+
+    .hero-model {
+        height: 450px;
+    }
+
+    .spec-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .add-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .add-form button {
+        grid-column: 1 / -1;
+    }
+
+    .filter-controls {
+        grid-template-columns: 1fr 0.6fr;
+    }
+
+    .truck-overview,
+    .recent-projects,
+    .content-section {
+        padding: 5rem 7%;
+    }
+
+}
+
+@media screen and (min-width: 1000px) {
+
+    .site-header {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero {
+        padding-left: 7%;
+        padding-right: 7%;
+
+        min-height: 700px;
+        gap: 3rem;
+    }
+
+    .hero-model {
+        height: 520px;
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .truck-overview,
+    .recent-projects,
+    .content-section {
+        padding: 5rem 10%;
+    }
+
+}
+
+@media screen and (max-width: 699px) {
+
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 1rem;
+        padding: 1rem 5%;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    nav a {
+        font-size: 0.7rem;
+        padding: 0.65rem 0.7rem;
+    }
+
+    .hero {
+        padding: 3.5rem 5%;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .hero-model {
+        height: 350px;
+    }
+
+    .truck-overview,
+    .recent-projects,
+    .content-section {
+        padding: 3.5rem 5%;
+    }
+
+    .spec-grid {
+        gap: 0.7rem;
+    }
+
+    .spec-card {
+        padding: 1rem;
+    }
+
+    .progress-label {
+        font-size: 0.8rem;
+    }
+
+    .total-cost strong {
+        font-size: 1.15rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+
+}

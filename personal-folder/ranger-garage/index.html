@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Follow the restoration of a 1989 Ford Ranger. Explore repairs, maintenance, restoration projects, parts, and expenses.">
+
+    <title>Ranger Garage | 1989 Ford Ranger</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <script
+        type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js">
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a href="#home" class="logo">
+            RANGER <span>GARAGE</span>
+            <small>1989 RESTORATION PROJECT</small>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#maintenance">Maintenance</a>
+            <a href="#parts">Parts</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">THE RESTORATION PROJECT</p>
+
+                <h1>1989 FORD RANGER</h1>
+
+                <p>
+                    Every truck has a story. This one is just getting started.
+
+                    Follow the restoration of a classic 1989 Ford Ranger,
+                    documenting repairs, maintenance, upgrades, and everything
+                    that goes into bringing an old truck back to life.
+                </p>
+
+                <a href="#projects" class="button">
+                    Explore The Build
+                </a>
+
+            </div>
+
+            <div class="truck-viewer">
+
+                <model-viewer
+                    class="hero-model"
+                    src="models/ranger.glb"
+                    alt="Interactive 3D vintage pickup truck"
+                    camera-controls
+                    camera-orbit="0deg 75deg 75%"
+                    disable-pan
+                    touch-action="pan-y"
+                    interaction-prompt="auto"
+                    shadow-intensity="1">
+
+                </model-viewer>
+
+                <p class="viewer-instructions">
+                    <span>↔</span>
+                    Click and drag to rotate the truck
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="truck-overview">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">THE TRUCK</p>
+
+                <h2>GET TO KNOW THE RANGER</h2>
+
+                <p>
+                    A classic 1989 Ford Ranger pickup truck undergoing
+                    a full restoration. This project focuses on improving
+                    reliability, appearance, and overall condition while
+                    documenting the work along the way.
+                </p>
+
+            </div>
+
+            <img
+                src="images/ranger.png"
+                alt="Photograph of the 1989 Ford Ranger restoration project"
+                id="truck-photo"
+                class="truck-photo"
+            >
+
+            <div class="spec-grid">
+
+                <div class="spec-card">
+                    <h3>YEAR</h3>
+                    <p>1989</p>
+                </div>
+
+                <div class="spec-card">
+                    <h3>MAKE</h3>
+                    <p>Ford</p>
+                </div>
+
+                <div class="spec-card">
+                    <h3>MODEL</h3>
+                    <p>Ranger</p>
+                </div>
+
+                <div class="spec-card">
+                    <h3>ENGINE</h3>
+                    <p>2.9L V6</p>
+                </div>
+
+                <div class="spec-card">
+                    <h3>DRIVETRAIN</h3>
+                    <p>4WD</p>
+                </div>
+
+                <div class="spec-card">
+                    <h3>CURRENT CONDITION</h3>
+                    <p>Restoration In Progress</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="recent-projects">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">LATEST UPDATES</p>
+
+                <h2>RECENT PROJECTS</h2>
+
+                <p>
+                    A look at the latest repairs and improvements
+                    made to the Ranger.
+                </p>
+
+            </div>
+
+            <div
+                id="recent-project-list"
+                class="project-grid">
+            </div>
+
+
+            <div class="center-button">
+
+                <a href="#projects" class="button">
+                    View All Projects
+                </a>
+            </div>
+
+        </section>
+
+        <section id="projects" class="content-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">THE BUILD</p>
+
+                <h2>PROJECTS & REPAIRS</h2>
+
+                <p>
+                    This section documents the repairs, upgrades,
+                    and restoration work performed on the 1989 Ford Ranger.
+                    Browse previous projects or add new work to the garage.
+                </p>
+
+            </div>
+
+            <h3>Add a New Project</h3>
+
+            <form id="project-form" class="add-form">
+
+                <label for="project-title">
+                    Project Title
+
+                    <input
+                        type="text"
+                        id="project-title"
+                        placeholder="Example: Brake Replacement"
+                        required
+                    >
+                </label>
+
+
+                <label for="project-description">
+                    Description
+
+                    <input
+                        type="text"
+                        id="project-description"
+                        placeholder="Describe the project..."
+                        required
+                    >
+                </label>
+
+
+                <label for="project-category">
+                    Category
+
+                    <select id="project-category" required>
+
+                        <option value="" disabled selected>
+                            Select a category
+                        </option>
+
+                        <option value="Engine">Engine</option>
+                        <option value="Body">Body</option>
+                        <option value="Interior">Interior</option>
+                        <option value="Electrical">Electrical</option>
+                        <option value="Upgrades">Upgrades</option>
+
+                    </select>
+
+                </label>
+
+
+                <label for="project-status">
+                    Completion Status
+
+                    <select id="project-status" required>
+
+                        <option value="" disabled selected>
+                            Select a status
+                        </option>
+
+                        <option value="Planned">Planned</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Completed">Completed</option>
+
+                    </select>
+
+                </label>
+
+
+                <label for="project-date">
+                    Project Date
+
+                    <input
+                        type="date"
+                        id="project-date"
+                    >
+                </label>
+
+
+                <label for="project-image">
+                    Project Image Path (Optional)
+
+                    <input
+                        type="text"
+                        id="project-image"
+                        placeholder="images/brake-repair.jpg"
+                    >
+                </label>
+
+
+                <button type="submit">
+                    Add Project
+                </button>
+
+            </form>
+
+            <p
+                id="project-message"
+                class="form-message"
+                aria-live="polite">
+            </p>
+
+            <div class="filter-panel">
+
+                <h3>Find a Project</h3>
+
+                <div class="filter-controls">
+
+                    <label for="project-search">
+                        Search Projects
+
+                        <input
+                            type="search"
+                            id="project-search"
+                            placeholder="Search projects..."
+                        >
+                    </label>
+
+
+                    <label for="category-filter">
+                        Category
+
+                        <select id="category-filter">
+
+                            <option value="All">All Categories</option>
+                            <option value="Engine">Engine</option>
+                            <option value="Body">Body</option>
+                            <option value="Interior">Interior</option>
+                            <option value="Electrical">Electrical</option>
+                            <option value="Upgrades">Upgrades</option>
+
+                        </select>
+
+                    </label>
+
+                </div>
+
+                <div class="filter-row">
+
+                    <span>Completion Status</span>
+
+                    <div class="filter-buttons">
+
+                        <button
+                            type="button"
+                            class="filter-button active"
+                            data-status="All"
+                            aria-pressed="true">
+                            All
+                        </button>
+
+                        <button
+                            type="button"
+                            class="filter-button"
+                            data-status="Completed"
+                            aria-pressed="false">
+                            Completed
+                        </button>
+
+                        <button
+                            type="button"
+                            class="filter-button"
+                            data-status="In Progress"
+                            aria-pressed="false">
+                            In Progress
+                        </button>
+
+                        <button
+                            type="button"
+                            class="filter-button"
+                            data-status="Planned"
+                            aria-pressed="false">
+                            Planned
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <h3 class="project-list-heading">ALL PROJECTS</h3>
+
+            <div
+                id="project-list"
+                class="project-grid">
+            </div>
+
+
+            <p id="no-results" hidden>
+                No projects found. Try changing your search or filters.
+            </p>
+
+        </section>
+
+        <section id="maintenance" class="content-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">KEEP IT RUNNING</p>
+
+                <h2>MAINTENANCE & RESTORATION</h2>
+
+                <p>
+                    Regular maintenance keeps an old truck reliable.
+                    Track important service tasks and monitor what still
+                    needs attention.
+                </p>
+
+            </div>
+
+            <div class="maintenance-dashboard">
+
+                <h3>MAINTENANCE CHECKLIST</h3>
+
+                <div class="progress-label">
+
+                    <span>Maintenance Progress</span>
+
+                    <span id="progress-text">
+                        0/6 Complete
+                    </span>
+
+                </div>
+
+                <progress
+                    id="progress-bar"
+                    value="0"
+                    max="6">
+                </progress>
+
+                <div
+                    id="maintenance-list"
+                    class="maintenance-list">
+                </div>
+
+            </div>
+
+            <h3>Add a Maintenance Task</h3>
+
+            <form id="maintenance-form" class="add-form">
+
+                <label for="maintenance-name">
+                    Task Name
+
+                    <input
+                        type="text"
+                        id="maintenance-name"
+                        placeholder="Example: Change spark plugs"
+                        required
+                    >
+                </label>
+
+
+                <button type="submit">
+                    Add Maintenance Task
+                </button>
+
+            </form>
+
+            <p
+                id="maintenance-message"
+                class="form-message"
+                aria-live="polite">
+            </p>
+
+            <div class="service-history">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">RECORD OF THE WORK</p>
+
+                    <h2>SERVICE HISTORY</h2>
+
+                    <p>
+                        Keep a record of completed repairs, service dates,
+                        parts used, and expenses.
+                    </p>
+
+                </div>
+
+                <div class="table-container">
+
+                    <table class="service-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Service Date</th>
+                                <th>Maintenance Item</th>
+                                <th>Parts Used</th>
+                                <th>Cost</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="service-history-list">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <h3>Add a Service Record</h3>
+
+                <form id="service-form" class="add-form">
+
+                    <label for="service-date">
+                        Service Date
+
+                        <input
+                            type="date"
+                            id="service-date"
+                            required
+                        >
+                    </label>
+
+
+                    <label for="service-item">
+                        Maintenance Item
+
+                        <input
+                            type="text"
+                            id="service-item"
+                            placeholder="Example: Oil Change"
+                            required
+                        >
+                    </label>
+
+
+                    <label for="service-parts">
+                        Parts Used
+
+                        <input
+                            type="text"
+                            id="service-parts"
+                            placeholder="Example: Oil Filter"
+                        >
+                    </label>
+
+
+                    <label for="service-cost">
+                        Service Cost ($)
+
+                        <input
+                            type="number"
+                            id="service-cost"
+                            min="0"
+                            step="0.01"
+                            placeholder="Example: 45.00"
+                            required
+                        >
+                    </label>
+
+
+                    <button type="submit">
+                        Add Service Record
+                    </button>
+
+                </form>
+
+
+                <p
+                    id="service-message"
+                    class="form-message"
+                    aria-live="polite">
+                </p>
+
+            </div>
+
+        </section>
+
+        <section id="parts" class="content-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">THE GARAGE INVENTORY</p>
+
+                <h2>PARTS & COSTS</h2>
+
+                <p>
+                    Track the parts purchased for the Ranger
+                    and calculate the estimated restoration expenses.
+                </p>
+
+            </div>
+
+            <h3>Add a New Part</h3>
+
+            <form id="parts-form" class="add-form">
+
+                <label for="part-name">
+                    Part Name
+
+                    <input
+                        type="text"
+                        id="part-name"
+                        placeholder="Example: Brake Pads"
+                        required
+                    >
+                </label>
+
+
+                <label for="part-price">
+                    Part Price ($)
+
+                    <input
+                        type="number"
+                        id="part-price"
+                        placeholder="Example: 45.00"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+                </label>
+
+
+                <button type="submit">
+                    Add Part
+                </button>
+
+            </form>
+
+
+            <p
+                id="parts-message"
+                class="form-message"
+                aria-live="polite">
+            </p>
+
+            <div class="parts-container">
+
+                <h3>ADDED PARTS</h3>
+
+                <div
+                    id="parts-list"
+                    class="parts-list">
+                </div>
+
+            </div>
+
+            <div class="total-cost">
+
+                <span>TOTAL ESTIMATED COST</span>
+
+                <strong id="total-cost">
+                    $0.00
+                </strong>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <a href="#home" class="logo">
+            RANGER <span>GARAGE</span>
+        </a>
+
+        <nav aria-label="Footer navigation">
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#maintenance">Maintenance</a>
+            <a href="#parts">Parts</a>
+        </nav>
+
+        <p>
+            &copy; 2026 Ranger Garage | 1989 Ford Ranger Restoration
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
